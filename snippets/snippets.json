@@ -1,1 +1,11 @@
-
+{
+  "console.log": { "prefix": "clg", "body": "console.log($1);$0" },
+  "console.warn": { "prefix": "cwn", "body": "console.warn($1);$0" },
+  "console.error": { "prefix": "cer", "body": "console.error($1);$0" },
+  "labelled log": { "prefix": "clv", "body": "console.log('${1:value}:', ${1:value});$0" },
+  "fetch with error handling": { "prefix": "fch", "body": ["try {", "\tconst response = await fetch('${1:url}');", "\tif (!response.ok) {", "\t\tthrow new Error(`HTTP \\${response.status}`);", "\t}", "\tconst ${2:data} = await response.json();", "\t$0", "} catch (error) {", "\tconsole.error('Request failed:', error);", "}"] },
+  "addEventListener": { "prefix": "ael", "body": ["${1:element}.addEventListener('${2:click}', (${3:event}) => {", "\t$0", "});"] },
+  "querySelector": { "prefix": "qs", "body": "const ${1:element} = document.querySelector('${2:selector}');$0" },
+  "async arrow function": { "prefix": "aaf", "body": ["const ${1:name} = async (${2:params}) => {", "\t$0", "};"] },
+  "try catch": { "prefix": "tca", "body": ["try {", "\t$1", "} catch (error) {", "\tconsole.error(error);$0", "}"] }
+}
