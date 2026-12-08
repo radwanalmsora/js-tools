@@ -1,0 +1,21 @@
+{
+ "cmd.menu": "打开工具菜单",
+ "cmd.liveStart": "启动实时服务器",
+ "cmd.liveStop": "停止实时服务器",
+ "cmd.run": "运行选中代码",
+ "cmd.regex": "正则测试器",
+ "cmd.format": "格式化文件",
+ "cmd.minify": "压缩文件",
+ "cmd.removeLogs": "删除 console（文件）",
+ "cmd.removeLogsProject": "删除 console（项目）",
+ "cmd.es6": "ES5 转 ES6+",
+ "cmd.json": "JSON 转 JS / TypeScript",
+ "cmd.curl": "cURL 转 fetch",
+ "cmd.async": ".then() 转 async/await",
+ "cmd.security": "安全扫描",
+ "cmd.complexity": "代码复杂度分析",
+ "cmd.importCost": "开关导入体积",
+ "cmd.jsdoc": "生成 JSDoc",
+ "cmd.mock": "生成模拟数据",
+ "cmd.packages": "package.json 管理器"
+}

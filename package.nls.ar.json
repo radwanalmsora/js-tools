@@ -1,0 +1,21 @@
+{
+ "cmd.menu": "فتح قائمة الأدوات",
+ "cmd.liveStart": "تشغيل خادم المعاينة",
+ "cmd.liveStop": "إيقاف خادم المعاينة",
+ "cmd.run": "تشغيل الكود المحدد",
+ "cmd.regex": "مختبر التعابير النمطية",
+ "cmd.format": "تنسيق الملف",
+ "cmd.minify": "ضغط الملف",
+ "cmd.removeLogs": "حذف console من الملف",
+ "cmd.removeLogsProject": "حذف console من المشروع",
+ "cmd.es6": "تحويل ES5 إلى ES6+",
+ "cmd.json": "تحويل JSON إلى JS / TypeScript",
+ "cmd.curl": "تحويل cURL إلى fetch",
+ "cmd.async": "تحويل .then() إلى async/await",
+ "cmd.security": "فحص الثغرات الأمنية",
+ "cmd.complexity": "تحليل تعقيد الكود",
+ "cmd.importCost": "تشغيل/إيقاف حجم الاستيراد",
+ "cmd.jsdoc": "توليد توثيق JSDoc",
+ "cmd.mock": "توليد بيانات وهمية",
+ "cmd.packages": "مدير package.json"
+}

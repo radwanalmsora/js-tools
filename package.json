@@ -1,0 +1,327 @@
+{
+  "name": "js-tools",
+  "displayName": "JS Tools",
+  "version": "1.0.0",
+  "publisher": "js-tools-dev",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "description": "All-in-one JavaScript toolkit: live server, inline runner, regex tester, formatter, minifier, AST refactoring, security scanner, import cost, converters and more.",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Formatters",
+    "Linters",
+    "Snippets",
+    "Other"
+  ],
+  "keywords": [
+    "javascript",
+    "typescript",
+    "live server",
+    "regex",
+    "minify",
+    "refactor",
+    "security",
+    "jsdoc"
+  ],
+  "galleryBanner": {
+    "color": "#1b1f4b",
+    "theme": "dark"
+  },
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "Code runner, live server and package manager require a trusted workspace."
+    },
+    "virtualWorkspaces": false
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "jsTools.menu",
+        "title": "%cmd.menu%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.liveStart",
+        "title": "%cmd.liveStart%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.liveStop",
+        "title": "%cmd.liveStop%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.run",
+        "title": "%cmd.run%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.regex",
+        "title": "%cmd.regex%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.format",
+        "title": "%cmd.format%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.minify",
+        "title": "%cmd.minify%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.removeLogs",
+        "title": "%cmd.removeLogs%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.removeLogsProject",
+        "title": "%cmd.removeLogsProject%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.es6",
+        "title": "%cmd.es6%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.json",
+        "title": "%cmd.json%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.curl",
+        "title": "%cmd.curl%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.async",
+        "title": "%cmd.async%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.security",
+        "title": "%cmd.security%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.complexity",
+        "title": "%cmd.complexity%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.importCost",
+        "title": "%cmd.importCost%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.jsdoc",
+        "title": "%cmd.jsdoc%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.mock",
+        "title": "%cmd.mock%",
+        "category": "JS Tools"
+      },
+      {
+        "command": "jsTools.packages",
+        "title": "%cmd.packages%",
+        "category": "JS Tools"
+      }
+    ],
+    "submenus": [
+      {
+        "id": "jsTools.context",
+        "label": "JS Tools"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "submenu": "jsTools.context",
+          "group": "7_modification"
+        }
+      ],
+      "jsTools.context": [
+        {
+          "command": "jsTools.run"
+        },
+        {
+          "command": "jsTools.format"
+        },
+        {
+          "command": "jsTools.removeLogs"
+        },
+        {
+          "command": "jsTools.es6"
+        },
+        {
+          "command": "jsTools.async"
+        },
+        {
+          "command": "jsTools.jsdoc"
+        },
+        {
+          "command": "jsTools.security"
+        },
+        {
+          "command": "jsTools.complexity"
+        },
+        {
+          "command": "jsTools.minify"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "jsTools.run",
+        "key": "ctrl+alt+r",
+        "mac": "cmd+alt+r",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "jsTools.jsdoc",
+        "key": "ctrl+alt+d",
+        "mac": "cmd+alt+j",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "jsTools.menu",
+        "key": "ctrl+alt+t",
+        "mac": "cmd+alt+t"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "javascript",
+        "path": "./snippets/snippets.json"
+      },
+      {
+        "language": "javascriptreact",
+        "path": "./snippets/snippets.json"
+      },
+      {
+        "language": "typescript",
+        "path": "./snippets/snippets.json"
+      },
+      {
+        "language": "typescriptreact",
+        "path": "./snippets/snippets.json"
+      }
+    ],
+    "configuration": {
+      "title": "JS Tools",
+      "properties": {
+        "jsTools.language": {
+          "type": "string",
+          "default": "auto",
+          "enum": [
+            "auto",
+            "ar",
+            "de",
+            "en",
+            "es",
+            "fr",
+            "ja",
+            "pt-br",
+            "ru",
+            "tr",
+            "zh-cn"
+          ],
+          "description": "Language of messages, menu and panels. \"auto\" follows VS Code, then the operating system."
+        },
+        "jsTools.liveServer.port": {
+          "type": "number",
+          "default": 5500,
+          "description": "Preferred port. A free port is chosen if it is busy."
+        },
+        "jsTools.runner.timeout": {
+          "type": "number",
+          "default": 3000,
+          "description": "Maximum run time of a snippet in milliseconds.",
+          "minimum": 100,
+          "maximum": 60000
+        },
+        "jsTools.removeLogs.methods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "log",
+            "warn"
+          ],
+          "description": "console methods to remove."
+        },
+        "jsTools.removeLogs.debugger": {
+          "type": "boolean",
+          "default": true,
+          "description": "Also remove debugger statements."
+        },
+        "jsTools.format.singleQuote": {
+          "type": "boolean",
+          "default": true,
+          "description": "Use single quotes."
+        },
+        "jsTools.format.semi": {
+          "type": "boolean",
+          "default": true,
+          "description": "Add semicolons."
+        },
+        "jsTools.format.tabWidth": {
+          "type": "number",
+          "default": 2,
+          "description": "Spaces per indentation level."
+        },
+        "jsTools.importCost.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show package sizes next to imports."
+        },
+        "jsTools.importCost.warnKB": {
+          "type": "number",
+          "default": 100,
+          "description": "Sizes above this are shown in red."
+        },
+        "jsTools.complexity.maxLines": {
+          "type": "number",
+          "default": 50,
+          "description": "Longest acceptable function."
+        },
+        "jsTools.complexity.maxDepth": {
+          "type": "number",
+          "default": 4,
+          "description": "Deepest acceptable nesting."
+        },
+        "jsTools.complexity.maxComplexity": {
+          "type": "number",
+          "default": 10,
+          "description": "Highest acceptable cyclomatic complexity."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node --test test/core.test.js test/extension.test.js",
+    "package": "vsce package"
+  },
+  "dependencies": {
+    "prettier": "^3.3.3",
+    "terser": "^5.36.0",
+    "typescript": "6.0.3",
+    "ws": "^8.18.0"
+  }
+}

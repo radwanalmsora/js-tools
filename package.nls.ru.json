@@ -1,0 +1,21 @@
+{
+ "cmd.menu": "Открыть меню инструментов",
+ "cmd.liveStart": "Запустить Live Server",
+ "cmd.liveStop": "Остановить Live Server",
+ "cmd.run": "Выполнить выделенный код",
+ "cmd.regex": "Тестер Regex",
+ "cmd.format": "Форматировать файл",
+ "cmd.minify": "Минифицировать файл",
+ "cmd.removeLogs": "Удалить console (файл)",
+ "cmd.removeLogsProject": "Удалить console (проект)",
+ "cmd.es6": "Преобразовать ES5 в ES6+",
+ "cmd.json": "JSON в JS / TypeScript",
+ "cmd.curl": "cURL в fetch",
+ "cmd.async": "Преобразовать .then() в async/await",
+ "cmd.security": "Проверить безопасность",
+ "cmd.complexity": "Анализ сложности",
+ "cmd.importCost": "Вкл/выкл Import Cost",
+ "cmd.jsdoc": "Создать JSDoc",
+ "cmd.mock": "Тестовые данные",
+ "cmd.packages": "Менеджер package.json"
+}

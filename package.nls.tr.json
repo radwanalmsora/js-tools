@@ -1,0 +1,21 @@
+{
+ "cmd.menu": "Araç menüsünü aç",
+ "cmd.liveStart": "Canlı sunucuyu başlat",
+ "cmd.liveStop": "Canlı sunucuyu durdur",
+ "cmd.run": "Seçili kodu çalıştır",
+ "cmd.regex": "Regex test aracı",
+ "cmd.format": "Dosyayı biçimlendir",
+ "cmd.minify": "Dosyayı küçült",
+ "cmd.removeLogs": "console sil (dosya)",
+ "cmd.removeLogsProject": "console sil (proje)",
+ "cmd.es6": "ES5 kodunu ES6+ yap",
+ "cmd.json": "JSON → JS / TypeScript",
+ "cmd.curl": "cURL → fetch",
+ "cmd.async": ".then() → async/await",
+ "cmd.security": "Güvenlik taraması",
+ "cmd.complexity": "Karmaşıklık analizi",
+ "cmd.importCost": "Import Cost aç/kapat",
+ "cmd.jsdoc": "JSDoc oluştur",
+ "cmd.mock": "Sahte veri üret",
+ "cmd.packages": "package.json yöneticisi"
+}

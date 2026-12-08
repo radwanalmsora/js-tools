@@ -1,0 +1,21 @@
+{
+ "cmd.menu": "ツールメニューを開く",
+ "cmd.liveStart": "ライブサーバーを起動",
+ "cmd.liveStop": "ライブサーバーを停止",
+ "cmd.run": "選択コードを実行",
+ "cmd.regex": "正規表現テスター",
+ "cmd.format": "ファイルを整形",
+ "cmd.minify": "ファイルを圧縮",
+ "cmd.removeLogs": "console を削除（ファイル）",
+ "cmd.removeLogsProject": "console を削除（プロジェクト）",
+ "cmd.es6": "ES5 を ES6+ に変換",
+ "cmd.json": "JSON を JS / TypeScript に",
+ "cmd.curl": "cURL を fetch に",
+ "cmd.async": ".then() を async/await に",
+ "cmd.security": "セキュリティ検査",
+ "cmd.complexity": "複雑度の解析",
+ "cmd.importCost": "Import Cost の切替",
+ "cmd.jsdoc": "JSDoc を生成",
+ "cmd.mock": "モックデータを生成",
+ "cmd.packages": "package.json マネージャー"
+}

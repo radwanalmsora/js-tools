@@ -1,0 +1,21 @@
+{
+ "cmd.menu": "Open tools menu",
+ "cmd.liveStart": "Start Live Server",
+ "cmd.liveStop": "Stop Live Server",
+ "cmd.run": "Run selected code",
+ "cmd.regex": "Regex Tester",
+ "cmd.format": "Format file",
+ "cmd.minify": "Minify file",
+ "cmd.removeLogs": "Remove console logs (file)",
+ "cmd.removeLogsProject": "Remove console logs (project)",
+ "cmd.es6": "Convert ES5 to ES6+",
+ "cmd.json": "JSON to JS / TypeScript",
+ "cmd.curl": "cURL to fetch",
+ "cmd.async": "Convert .then() to async/await",
+ "cmd.security": "Scan for security issues",
+ "cmd.complexity": "Analyze code complexity",
+ "cmd.importCost": "Toggle Import Cost",
+ "cmd.jsdoc": "Generate JSDoc",
+ "cmd.mock": "Generate mock data",
+ "cmd.packages": "package.json manager"
+}
