@@ -2,7 +2,7 @@
   "name": "js-tools",
   "displayName": "JS Tools",
   "version": "1.0.0",
-  "publisher": "js-tools-dev",
+  "publisher": "RadwanAlmsora",
   "license": "MIT",
   "icon": "media/icon.png",
   "description": "All-in-one JavaScript toolkit: live server, inline runner, regex tester, formatter, minifier, AST refactoring, security scanner, import cost, converters and more.",
