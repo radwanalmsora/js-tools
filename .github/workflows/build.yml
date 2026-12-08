@@ -1,1 +1,28 @@
+name: Build VSIX
 
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm install
+      - name: Test
+        run: npm test
+      - name: Package extension
+        run: npx --yes @vscode/vsce@3 package --allow-missing-repository --out js-tools.vsix
+      - name: Upload VSIX
+        uses: actions/upload-artifact@v4
+        with:
+          name: js-tools-vsix
+          path: js-tools.vsix
